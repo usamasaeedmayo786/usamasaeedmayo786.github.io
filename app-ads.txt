@@ -1,0 +1,4 @@
+# app-ads.txt for E-nnovation Entertainment Studio
+# After creating the app in AdMob, replace the line below with the exact line AdMob shows you
+# (AdMob > Apps > View all apps > app-ads.txt). It looks like:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
